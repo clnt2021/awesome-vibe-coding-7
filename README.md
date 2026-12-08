@@ -34,6 +34,7 @@ Vibe coding represents the shift from writing syntax to orchestrating AI models.
 * [Cline](https://github.com/cline/cline) - An autonomous coding agent right inside your IDE.
 * [Devin](https://cognition.ai/) - The first autonomous AI software engineer.
 * [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
+* [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards (zero crypto withdrawals).
 
 ## 🛡️ Security & AI Governance
 
